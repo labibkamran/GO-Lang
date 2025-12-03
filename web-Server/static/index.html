@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Go Test Server — Home</title>
+		<style>
+			body { font-family: system-ui, -apple-system, Roboto, "Segoe UI", sans-serif; padding: 2rem; max-width: 780px; margin: auto; }
+			h1 { color: #0b5cff; }
+			a.button { display: inline-block; margin-top: 1rem; padding: .6rem 1rem; background:#0b5cff; color: #fff; text-decoration: none; border-radius: 6px; }
+			footer { margin-top: 2.5rem; color: #666; font-size: .9rem }
+		</style>
+	</head>
+	<body>
+		<h1>Go Test Server</h1>
+		<p>Welcome — this is a minimal static homepage for testing your Go web server.</p>
+		<p>Use the quick links below to try the sample form and the static assets.</p>
+
+		<p>
+			<a class="button" href="/static/form.html">Open Sample Form</a>
+		</p>
+
+		<section>
+			<h2>How to use</h2>
+			<ul>
+				<li>Start your Go server (for example: <code>go run main.go</code> from the `web-Server` directory).</li>
+				<li>Open <code>http://localhost:8080/</code> (or the address your server uses).</li>
+				<li>Click "Open Sample Form" to test a POST request to the server.</li>
+			</ul>
+		</section>
+
+		<footer>
+			Served from <code>/static</code> — simple test pages for development.
+		</footer>
+	</body>
+</html>

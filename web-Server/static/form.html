@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Sample Form — Go Test</title>
+		<style>
+			body { font-family: system-ui, -apple-system, Roboto, "Segoe UI", sans-serif; padding: 2rem; max-width: 640px; margin: auto }
+			label { display:block; margin-top: .75rem }
+			input, textarea { width:100%; padding: .5rem; margin-top: .25rem; box-sizing: border-box }
+			button { margin-top: .9rem; padding: .6rem 1rem; background:#0b5cff; color:#fff; border:none; border-radius:6px }
+			.note { color:#666; font-size:.9rem }
+		</style>
+	</head>
+	<body>
+		<h1>Sample Form</h1>
+		<p class="note">This form posts to <code>/submit</code>. Adjust the action if your Go handler uses a different route.</p>
+
+		<form action="/submit" method="post">
+			<label for="name">Name</label>
+			<input id="name" name="name" type="text" placeholder="Your name" required />
+
+			<label for="email">Email</label>
+			<input id="email" name="email" type="email" placeholder="you@example.com" />
+
+			<label for="message">Message</label>
+			<textarea id="message" name="message" rows="6" placeholder="Write a short message..."></textarea>
+
+			<button type="submit">Send</button>
+		</form>
+
+		<p style="margin-top:1.25rem"><a href="/">← Back to Home</a></p>
+	</body>
+</html>
