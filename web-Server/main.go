@@ -30,7 +30,7 @@ func formHandler(w http.ResponseWriter, r *http.Request) {
 
 	fmt.Fprintf(w, "Name = %s\n", name)
 	fmt.Fprintf(w, "Email = %s\n", email)
-	fmt.Fprintf(w, "Message = %s\n", message)
+
 }
 
 func main() {
